@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abrahamic Sand Ministries (ASM®) | Official Blessing Store</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Official parody store of Abrahamic Sand Ministries (ASM®). Order authentic Beersheba desert sand jars, blessing PDFs, and VIP Negev collector editions with SandPay®." />
+  <meta name="keywords" content="Abrahamic Sand Ministries, Beersheba sand, Negev desert sand, blessing store, parody store, ASM" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph (Social & Link Previews) -->
+  <meta property="og:title" content="Abrahamic Sand Ministries (ASM®) | Official Blessing Store" />
+  <meta property="og:description" content="Own a piece of the Promised Dust. Authentic Beersheba Desert Sand® in starter pouches, VIP Negev jars, and Patriarch Reserve editions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="announcement-bar">
+    LIMITED HARVEST: Authentic Beersheba Desert Sand® — Free blessing PDF with every order!
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        ASM<span>®</span>
+        <small>Abrahamic Sand Ministries</small>
+      </div>
+      <nav>
+        <a href="#tiers">Tiers</a>
+        <a href="#about">Our Mission</a>
+        <button id="open-cart-btn" class="cart-btn">
+          Cart (<span id="cart-count">0</span>)
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge">Direct from Ancient Beersheba</span>
+          <h1>Own a Piece of the <span>Promised Dust</span></h1>
+          <p>
+            Collected near the historic routes of the Patriarchs (and definitely not from behind the apartment building).
+            Choose your blessing tier today.
+          </p>
+          <a href="#tiers" class="btn-primary">Choose Your Donation</a>
+        </div>
+        <div class="hero-card">
+          <div class="jar-placeholder">
+            <span>ASM®</span>
+            <p>50g Pure Negev Sand</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tiers" class="tiers-section">
+      <div class="container">
+        <h2>Choose Your Blessing Tier</h2>
+        <p class="subtitle">Pay over time with zero interest via <strong>SandPay®</strong> on orders over $35.</p>
+
+        <div class="tiers-grid">
+          <article class="tier-card">
+            <h3>Starter Grain</h3>
+            <div class="price">$25.00</div>
+            <ul>
+              <li>Small pouch of Beersheba Sand®</li>
+              <li>PDF: "30 Proverbs for Dust & Prosperity"</li>
+              <li>Digital Certificate of Appreciation</li>
+            </ul>
+            <button class="btn-add" data-name="Starter Grain ($25)" data-price="25">Add to Cart</button>
+          </article>
+
+          <article class="tier-card featured">
+            <div class="popular-tag">Most Popular</div>
+            <h3>VIP Negev Jar</h3>
+            <div class="price">$100.00</div>
+            <ul>
+              <li>Glass jar (50g) with golden lid</li>
+              <li>Authentic limestone pebble from the yard</li>
+              <li>Printed Certificate signed by the committee</li>
+            </ul>
+            <button class="btn-add" data-name="VIP Negev Jar ($100)" data-price="100">Add to Cart</button>
+          </article>
+
+          <article class="tier-card">
+            <h3>Patriarch Reserve</h3>
+            <div class="price">$500.00</div>
+            <ul>
+              <li>Hand-numbered collector jar (100g)</li>
+              <li>Bonus: Supermarket Olive Oil bottle</li>
+              <li>Priority mention in next balcony sweep</li>
+            </ul>
+            <button class="btn-add" data-name="Patriarch Reserve ($500)" data-price="500">Add to Cart</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container">
+        <h2>Why Beersheba Sand?</h2>
+        <p>
+          Featured in countless ancient texts, the Negev desert is the ultimate location for authentic,
+          sun-dried, wind-blown minerals. This website is a parody demonstration built with standard HTML, CSS, and JavaScript.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Disclaimer:</strong> All gifts are received without restriction. If too much sand is collected, the organization reserves the right to use the surplus for future balcony cleaning and other general purposes at its sole discretion.</p>
+      <p class="copyright">© 2026 Abrahamic Sand Ministries (Parody Demo).</p>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div id="cart-drawer" class="cart-drawer hidden">
+    <div class="cart-header">
+      <h3>Your Blessing Cart</h3>
+      <button id="close-cart-btn" class="close-btn">&times;</button>
+    </div>
+    <ul id="cart-items" class="cart-items"></ul>
+    <div class="cart-footer">
+      <div class="cart-total">Total: $<span id="cart-total">0</span>.00</div>
+      <button id="checkout-btn" class="btn-primary full-width">Proceed to Demo Checkout</button>
+    </div>
+  </div>
+
+  <!-- Demo Modal -->
+  <div id="checkout-modal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Demo Order Confirmed</h3>
+      <p>Thank you! No real money was charged, and no sand will actually be shipped from Be'er Sheva.</p>
+      <button id="close-modal-btn" class="btn-primary">Close</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
